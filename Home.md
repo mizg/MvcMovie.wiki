@@ -5,6 +5,6 @@ Welcome to the MvcMovie wiki!
 3. When the "about" menu item is clicked on, ActionResult About() is the method that gets called. and when the "contact" menu item is clicked on,  ActionResult Contact() is the method that gets called.
  
 ## Comments on **PART TWO: ADDING A CONTROLLER**
-1. Explain the Default route in an MVC application (controller, action, id). Give an example controller name, action name and a parameter.
+1. Explain the Default route in an MVC application (controller, action, id). (controller = "Home", action = "Index", id = UrlParameter.OptionalGive) is an example of controller name, action name and a parameter.
 2. The default Controller is Home and the default Action is Index.
 3.  
