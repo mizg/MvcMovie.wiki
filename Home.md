@@ -7,4 +7,4 @@ Welcome to the MvcMovie wiki!
 ## Comments on **PART TWO: ADDING A CONTROLLER**
 1. Explain the Default route in an MVC application (controller, action, id). (controller = "Home", action = "Index", id = UrlParameter.OptionalGive) is an example of controller name, action name and a parameter.
 2. The default Controller is Home and the default Action is Index.
-3.  
+3. 
