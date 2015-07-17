@@ -9,3 +9,9 @@ Welcome to the MvcMovie wiki!
 2. The default Controller is Home and the default Action is Index.
 3. Use a query with a question mark (in the address bar) to specify parameters (ex. http://localhost:60748/HelloWorld/Welcome/3?name=Rick)
 or in the route information we can specify multiple parameters (in routes.MapRoute in the Route.Config file).
+
+## Comments on **PART THREE: ADDING A VIEW**
+1. What is a shared view? Which shared view are you using in your application?
+2. What is the ViewBag?
+3. What does the @Html directive do?
+What does the ActionLink method generate in your page?
