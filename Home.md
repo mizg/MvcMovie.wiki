@@ -13,5 +13,7 @@ or in the route information we can specify multiple parameters (in routes.MapRou
 ## Comments on **PART THREE: ADDING A VIEW**
 1. What is a shared view? Which shared view are you using in your application?
 2. What is the ViewBag?
+ViewBag is a dynamic object that allows you to share values from the controller to the view. You define the properties for it. Used to pass objects between the template and the layout file.
 3. What does the @Html directive do?
-What does the ActionLink method generate in your page?
+
+   What does the ActionLink method generate in your page?
