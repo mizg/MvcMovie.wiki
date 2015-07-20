@@ -15,5 +15,14 @@ or in the route information we can specify multiple parameters (in routes.MapRou
 2. What is the ViewBag?
 ViewBag is a dynamic object that allows you to share values from the controller to the view. You define the properties for it. Used to pass objects between the template and the layout file.
 3. What does the @Html directive do?
-
+Connects to the RazorView
    What does the ActionLink method generate in your page?
+
+## Comments on **PART FOUR: ADDING A MODEL**
+1. What is a DBContext<Movie>? (use the C# names “generics” and “collection”)
+2. What is the {get; set;} syntax, and what does it do?
+
+## Comments on **PART FIVE: CONFIGURING DATABASES**
+1. How does your DBContext derived class find the database?
+2. Where are ConnectionStrings stored?
+3. What is the format for a connection string?
