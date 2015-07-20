@@ -22,7 +22,7 @@ Connects to the RazorView
 1. What is a DBContext<Movie>? (use the C# names “generics” and “collection”)
 DbContext is the primary class that is responsible for interacting with data as object. It constructs a new context instance using conventions to create the name of the database to which a connection will be made.
 2. What is the {get; set;} syntax, and what does it do?
-Get and set are accessors, meaning they're able to access data and info in private fields and usually do so from public properties.
+Get and set are accessors, meaning they're able to access data and info in private fields and usually do so from public properties. Accessors contain the executable statements associated with getting (reading or computing) or setting (writing) the property
 
 ## Comments on **PART FIVE: CONFIGURING DATABASES**
 1. How does your DBContext derived class find the database?
