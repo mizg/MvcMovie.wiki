@@ -28,3 +28,15 @@ Get and set are accessors, meaning they're able to access data and info in priva
 1. How does your DBContext derived class find the database?
 2. Where are ConnectionStrings stored?
 3. What is the format for a connection string?
+
+## Comments on **PART SIX: ACCESSING YOUR MODEL'S DATA FROM A CONTROLLER**
+1. What file handles validation for numbers in this application?
+in the Scripts folder jquery.validate.js
+2. What is the razor directive to repeat each movie?
+In the Index.cshtml file the @foreach loop that displays the variables for each movie.
+3. In what folder is your database stored?
+
+## Comments on **PART SEVEN: EXAMINING THE EDIT METHODS AND THE EDIT VIEW**
+1. Which HTTP verb is used to load the Edit form?
+2. Which HTTP verb is used to store updates?
+3. Name 4 Razor directives that can help build a form to edit an item in your model. Describe what each of them do.
