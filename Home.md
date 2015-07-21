@@ -40,3 +40,23 @@ In the Index.cshtml file the @foreach loop that displays the variables for each 
 1. Which HTTP verb is used to load the Edit form?
 2. Which HTTP verb is used to store updates?
 3. Name 4 Razor directives that can help build a form to edit an item in your model. Describe what each of them do.
+
+## Comments on **PART EIGHT: ADDING SEARCH**
+1. Does the Search function us a Get or a Post? Why?
+2. How does the controller filter the movie results?
+3. How does the controller know if the user just pressed search (or looking at all the movies)?
+
+## Comments on **PART NINE: ADDING A NEW FIELD**
+1. What is the method that creates the initial values in the database?
+2. Why is it important to ensure that records are added only when they do not already exist? Under what conditions would records already exist?
+3. What two methods must you run to migrate your database both forward and backward?
+
+## Comments on **PART TEN: ADDING VALIDATION**
+1. What C# language feature manages validation?
+2. What property tells you if the model has errors or not?
+3. What Razor attributes help to generate error messages in the view?
+
+## Comments on **PART ELEVEN: EXAMINING THE DETAILS AND DELETE METHODS**
+1. How does the application indicate that a movie is not found?
+2. How does the application confirm delete operations?
+3. How do you create an Action Method whose name does not match the Action URL?
